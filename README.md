@@ -11,8 +11,7 @@ Belum di-compile atau diuji di hardware. Yang sudah diuji di komputer: aturan la
 Flash 4 MB, dua slot OTA masing-masing 1,94 MB (`partitions.csv`).
 
 ## Pembaruan OTA
-Naikkan `FW_VERSION` di `main/main.cpp`, `idf.py build`, lalu pakai file `build/RC_Bus.bin`.
-Jangan unggah ke repo lama; publikasikan melalui panel admin Zetta RC. Referensi lama: `rc-bus-update` dan ubah `version.json`.
+Naikkan PROJECT_VER di CMakeLists.txt, jalankan idf.py build, lalu publikasikan build/RC_Bus.bin yang sudah diuji melalui panel admin Zetta RC. Worker membuat paket .zrc bertanda tangan; pelanggan mengunduh dengan MAC dan kode lisensi. Lihat panduan migrasi v2 di bawah.
 
 ## Pin (mengikuti PCB shield RC truk)
 | Fungsi | GPIO | Tempat di PCB truk |
