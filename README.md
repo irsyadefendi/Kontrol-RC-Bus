@@ -3,8 +3,8 @@
 Belum di-compile atau diuji di hardware. Yang sudah diuji di komputer: aturan lampu strip dan tombol web.
 
 ## Build (ESP-IDF + komponen Arduino, sama seperti proyek truk)
-1. Salin folder `components` dari proyek truk (ESP32Servo dan WebSockets) ke sini.
-2. `cmake -P get_libs.cmake` (mengunduh Adafruit NeoPixel dan U8g2).
+1. Library ESP32Servo dan WebSockets sudah tersedia di folder `components/`.
+2. `cmake -P get_libs.cmake` (mengunduh Adafruit NeoPixel dan U8g2 pada commit yang sama dengan arsip proyek).
 3. `idf.py set-target esp32`, lalu `idf.py build`.
 4. Pertama kali lewat USB: `idf.py flash`.
 
